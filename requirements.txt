@@ -1,0 +1,11 @@
+requests==2.31.0
+cloudscraper==1.2.71
+beautifulsoup4==4.12.2
+
+# Optional: For Google Sheets integration (Task 6)
+google-auth==2.23.3
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+google-api-python-client==2.108.0
+
+selenium==4.16.0
